@@ -86,5 +86,12 @@ h1{
 
 }
 
+ul{
+ list-style-type: none;
+}
+
+h3{
+    margin-top: 30px;
+}
 
 
