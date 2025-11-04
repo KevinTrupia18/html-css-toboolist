@@ -5,7 +5,7 @@
 }
 
 body{
-    background-color: gray;
+    background-color: #f5f5f5;
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -94,4 +94,72 @@ h3{
     margin-top: 30px;
 }
 
+.task-item{
+    height: 40px;
+    line-height: 40px;
+
+}
+
+.task-status{
+    color: green;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    font-size: 10px;
+    text-align: center;
+    line-height: 15px;
+    vertical-align: middle;
+}
+
+.task-status.task-done{
+    color: green;
+}
+
+.task-status.task-undone{
+    color: red;
+}
+
+.task-text{
+    vertical-align: middle;
+}
+
+.badge{
+    color: lightgray;
+    font-size: 10px;
+    border-radius: 10px;
+    padding: 5px 10px;
+    vertical-align: middle;
+}
+
+.bg-purple{
+    background-color: #9c72e4;
+
+}
+
+.bg-green{
+    background-color: #64c0a9;
+
+}
+
+.bg-orange{
+    background-color: #f29e33;
+
+}
+
+.bg-lightgreen{
+    background-color: #b0c926;
+
+}
+
+.bg-pink{
+    background-color: #d863a1;
+
+}
+
+.bg-blue{
+    background-color: #45abea;
+
+}
 
