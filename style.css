@@ -11,5 +11,20 @@ body{
 header{
     height: 70px;
     background-color: white;
+    line-height: 70px;
+    padding-left: 20px;
+}
+
+#logo{
+    height: 50px;
+    vertical-align: middle;
+    
+}
+
+h1{
+    display: inline;
+    font-weight: 900;
+    font-size: 38px;
+    vertical-align: middle;
 }
 
